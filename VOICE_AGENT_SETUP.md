@@ -23,7 +23,7 @@ the branded callout UI at any time by appending `?agentpreview=1` to the URL.
 
 Under the agent's **Knowledge base**, add:
 
-- Upload `assets/Terrill_Hilliard_Resume_2026.pdf`.
+- Upload `assets/Terrill_Hilliard_Resume_CV.pdf`.
 - Paste the text of each project (JURIS AI, Home SOC Lab, Splunk capstone) and
   the three blog posts.
 - Add a short "fast facts" note: availability (immediate; remote/hybrid/onsite/
