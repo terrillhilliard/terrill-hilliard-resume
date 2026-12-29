@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+<title id="title">Rapid Pipe Pro portfolio artwork</title>
+<desc id="desc">A branded abstract plumbing pipe illustration for the Rapid Pipe Pro live app.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071827"/><stop offset="1" stop-color="#102d43"/></linearGradient>
+  <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<circle cx="865" cy="375" r="310" fill="url(#glow)"/>
+<g fill="none" stroke="url(#pipe)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M710 178h145a70 70 0 0 1 70 70v66a70 70 0 0 0 70 70h42"/>
+  <path d="M710 572h145a70 70 0 0 0 70-70v-66a70 70 0 0 1 70-70h42"/>
+  <path d="M710 375h170"/>
+</g>
+<g fill="#0c2234" stroke="#38bdf8" stroke-width="11">
+  <circle cx="710" cy="178" r="28"/><circle cx="710" cy="572" r="28"/><circle cx="1040" cy="375" r="28"/>
+</g>
+<path d="M153 166h95v30h-65v104h-30zM248 196h30a47 47 0 1 1 0 94h-30v-30h30a17 17 0 1 0 0-34h-30z" fill="#2dd4bf"/>
+<text x="150" y="387" fill="#f3f8fb" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="2">RAPID PIPE</text>
+<text x="150" y="466" fill="#f3f8fb" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="2">PRO</text>
+<rect x="150" y="515" width="260" height="44" rx="22" fill="#15384b" stroke="#2b6276"/>
+<circle cx="176" cy="537" r="6" fill="#2dd4bf"/>
+<text x="194" y="543" fill="#a9c5d2" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PLUMBING APP</text>
+<text x="150" y="632" fill="#7f9eac" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">LIVE WEB APP</text>
+</svg>
